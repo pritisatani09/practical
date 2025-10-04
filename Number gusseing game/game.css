@@ -1,0 +1,75 @@
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #74ebd5, #9face6);
+background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsnr_JzPa41j7EKctSCpNA4YslUmbHMCz3ig&s");
+display: flex;
+object-fit: cover;
+flex-wrap: nowrap;
+background-size: cover;
+background-repeat: no-repeat;
+justify-content: center;
+align-items: center;
+height: 100vh;
+/* overflow: hidden; */
+width: 100%;
+margin: 0;
+}
+
+.game-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+input[type="number"] {
+  padding: 10px;
+  width: 80%;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+.feedback {
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.attempts, .previous-guesses {
+  margin: 10px 0;
+  color: #444;
+}
+
+.restart-btn {
+  display: none;
+  background: #2196F3;
+  margin-top: 15px;
+}
+
+.restart-btn:hover {
+  background: #1976D2;
+}
